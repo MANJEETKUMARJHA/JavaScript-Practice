@@ -23,4 +23,14 @@ for (const key in myObj) {
     
     
 }
-// last time is 16min
+
+
+// --- 2. Looping over an Array ---
+// Arrays are objects under the hood where the keys are index numbers (0, 1, 2...).
+
+const language = ['js', 'cpp', "rb", 'java'];
+
+for (const key in language) {
+    // console.log(key); -> prints 0, 1, 2, 3 (the index numbers, not the values)
+    console.log(`Index ${key} :- ${language[key]}`);
+}
