@@ -34,3 +34,15 @@ for (const key in language) {
     // console.log(key); -> prints 0, 1, 2, 3 (the index numbers, not the values)
     console.log(`Index ${key} :- ${language[key]}`);
 }
+
+
+// --- 3. Maps do NOT work with for...in ---
+const map = new Map();
+map.set('IN', 'India');
+map.set('US', 'United States of America');
+map.set('FR', 'France');
+
+// Prints nothing and throws no error (Maps are not enumerable objects—use for...of instead)
+for (const key in map) {
+    console.log(key);
+}
