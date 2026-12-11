@@ -46,3 +46,36 @@ map.set('FR', 'France');
 for (const key in map) {
     console.log(key);
 }
+
+
+
+// for now this notes prefred to gemini so it is temp
+
+// ==========================================
+// THE .forEach() LOOP (High-Order Array Method)
+// ==========================================
+
+// .forEach() is a built-in array method that takes a "callback function"
+// (a function without a name) and runs it once for every element in the array.
+
+const coding = ["js", "ruby", "java", "python", "cpp"];
+
+// --- 1. Using a normal callback function ---
+// coding.forEach(function (val) { ... })
+
+// --- 2. Using an arrow function ---
+// coding.forEach((item) => { ... })
+
+// --- 3. Passing a separate function reference ---
+// function printMe(item) { console.log(item); }
+// coding.forEach(printMe);
+
+// --- 4. Accessing item, index, and the full array ---
+// coding.forEach((item, index, arr) => { ... })
+
+// --- 5. Looping over an Array of Objects [{}, {}, {}] ---
+const myCoding = [
+    { languageName: "javascript", fileExtension: "js" },
+    { languageName: "java", fileExtension: "java" },
+    { languageName: "python", fileExtension: "py" }
+];
