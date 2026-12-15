@@ -79,3 +79,13 @@ const myCoding = [
     { languageName: "java", fileExtension: "java" },
     { languageName: "python", fileExtension: "py" }
 ];
+
+
+// course will be continue form towmorrow
+
+// ==========================================
+// THE .filter() METHOD (High-Order Array Method)
+// ==========================================
+
+// Why not .forEach()?
+// .forEach() NEVER returns a value (it always returns undefined).
