@@ -104,3 +104,9 @@ console.log(values); // Output: undefined
 // ---- Syntax ----
 // const newArray = array.filter((item) => condition);
 
+// --- 1. Basic Filtering (Implicit Return) ---
+const myNums = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10];
+
+// No curly braces {} means the condition is returned automatically
+const newNums = myNums.filter((num) => num > 4);
+console.log(newNums); // Output: [ 5, 6, 7, 8, 9, 10 ]
