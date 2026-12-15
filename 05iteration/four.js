@@ -97,3 +97,10 @@ const values = coding1.forEach((item) => {
     return item;
 });
 console.log(values); // Output: undefined
+
+// .filter() loops through an array, tests each item against a condition,
+// and RETURNS a new array containing only the items where the condition is true.
+
+// ---- Syntax ----
+// const newArray = array.filter((item) => condition);
+
