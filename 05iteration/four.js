@@ -89,3 +89,11 @@ const myCoding = [
 
 // Why not .forEach()?
 // .forEach() NEVER returns a value (it always returns undefined).
+
+
+const coding1 = ["js", "ruby", "java", "python", "cpp"];
+
+const values = coding1.forEach((item) => {
+    return item;
+});
+console.log(values); // Output: undefined
