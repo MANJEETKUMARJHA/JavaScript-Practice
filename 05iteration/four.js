@@ -110,3 +110,9 @@ const myNums = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10];
 // No curly braces {} means the condition is returned automatically
 const newNums = myNums.filter((num) => num > 4);
 console.log(newNums); // Output: [ 5, 6, 7, 8, 9, 10 ]
+
+
+// --- 2. IMPORTANT RULE: Curly Braces {} Require Explicit 'return' ---
+// If you open a scope with { }, you MUST write the 'return' keyword.   
+
+
