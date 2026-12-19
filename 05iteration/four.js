@@ -120,3 +120,12 @@ const scopedNums = myNums.filter((num) => {
     // num > 4;        // Returns [] (empty array) because nothing was returned
     return num > 4;    //  Returns [ 5, 6, 7, 8, 9, 10 ]
 });
+
+
+// --- 3. Doing the Same Thing with .forEach() (More Work) ---
+const manualNums = [];
+myNums.forEach((num) => {
+    if (num > 4) {
+        manualNums.push(num);
+    }
+});
