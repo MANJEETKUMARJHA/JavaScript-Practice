@@ -116,3 +116,7 @@ console.log(newNums); // Output: [ 5, 6, 7, 8, 9, 10 ]
 // If you open a scope with { }, you MUST write the 'return' keyword.   
 
 
+const scopedNums = myNums.filter((num) => {
+    // num > 4;        // Returns [] (empty array) because nothing was returned
+    return num > 4;    //  Returns [ 5, 6, 7, 8, 9, 10 ]
+});
