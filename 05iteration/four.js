@@ -147,3 +147,9 @@ const books = [
 // Filter by single condition
 let userBooks = books.filter((bk) => bk.genre === "History");
 
+// Filter by multiple conditions using && (AND)
+userBooks = books.filter((bk) => {
+    return bk.publish >= 1995 && bk.genre === "History";
+});
+
+console.log(userBooks);
