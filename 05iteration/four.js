@@ -164,3 +164,12 @@ console.log(userBooks);
 // .map() is a High-Order Array Method that runs a callback function on EVERY
 // item in an array, transforms it, and RETURNS a new array of the same length.
 // Note: It does NOT change (mutate) the original array.
+
+
+// ---- Syntax ----
+// const newArray = array.map((item) => transformedItem);
+
+// --- 1. Basic Mapping (Implicit Return) ---
+const myNums1 = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10];
+
+console.log(myNums1);
