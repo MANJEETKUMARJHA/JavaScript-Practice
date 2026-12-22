@@ -153,3 +153,14 @@ userBooks = books.filter((bk) => {
 });
 
 console.log(userBooks);
+
+
+
+// this is second part notts help with gimini 
+// ==========================================
+// THE .map() METHOD & METHOD CHAINING
+// ==========================================
+
+// .map() is a High-Order Array Method that runs a callback function on EVERY
+// item in an array, transforms it, and RETURNS a new array of the same length.
+// Note: It does NOT change (mutate) the original array.
