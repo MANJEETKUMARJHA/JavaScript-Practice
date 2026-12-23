@@ -81,6 +81,29 @@ const myCoding = [
 ];
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 // course will be continue form towmorrow
 
 // ==========================================
@@ -173,3 +196,12 @@ console.log(userBooks);
 const myNums1 = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10];
 
 console.log(myNums1);
+
+// No curly braces {} means the new value is returned automatically
+const addedTen = myNums.map((num) => num + 10);
+
+console.log(addedTen); // Output: [ 11, 12, 13, 14, 15, 16, 17, 18, 19, 20 ]
+
+
+// --- 2. IMPORTANT RULE: Curly Braces {} Required Explicit 'return' ---
+// If you open a scope with { }, you must write the return keyword.
