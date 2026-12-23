@@ -205,3 +205,9 @@ console.log(addedTen); // Output: [ 11, 12, 13, 14, 15, 16, 17, 18, 19, 20 ]
 
 // --- 2. IMPORTANT RULE: Curly Braces {} Required Explicit 'return' ---
 // If you open a scope with { }, you must write the return keyword.
+
+
+const scopedNums1 = myNums.map((num) => {
+    // num + 10;        // ❌ Returns [ undefined, undefined, ... ] (10 undefineds!)
+    return num + 10;    // ✅ Returns [ 11, 12, 13, 14, 15, 16, 17, 18, 19, 20 ]
+});
