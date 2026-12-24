@@ -51,6 +51,7 @@ console.log(output); // Output: hello World!
 // Maps : it is object and hold key value pair 
 // it also help in remamber the original insertiion order of the key value.
 // no duplicate value and ervey is unique (duplicate keys overwrite old values, though values can repeat).
+// it is also iritable 
 
 const map = new Map()
 map.set('IN', "India")
@@ -70,7 +71,7 @@ for (const key of map) {
 }
 
 // destracturing of array using [key, value] unpacks each pair into separate variables
-// throug using [] we can seprate the 
+// throug using Squre bracket [] we can seprate value and key like this [ 'IN', 'India' ] to this IN :- India
 for (const [key, value] of map) {
     console.log(key,':-', value );
     
