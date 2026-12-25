@@ -8,7 +8,7 @@
 // for (const key in object) {
 //     // code to execute using key and object[key]
 // }
-
+// basically we use for in loop on object and in array for of loop this is mainly use 
 
 // // --- 1. Looping over a Plain Object ---
 const myObj = {
@@ -53,6 +53,19 @@ for (const key in map) {
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+// this is on file_five.js
 // for now this notes prefred to gemini so it is temp
 
 // ==========================================
