@@ -42,10 +42,14 @@ map.set('IN', 'India');
 map.set('US', 'United States of America');
 map.set('FR', 'France');
 
-// Prints nothing and throws no error (Maps are not enumerable objects—use for...of instead)
+// this Prints nothing and throws no error bueause this is map is not iritebale  (Maps are not enumerable objects—use for...of instead)
+// 
 for (const key in map) {
     console.log(key);
 }
+
+
+
 
 
 
@@ -79,30 +83,6 @@ const myCoding = [
     { languageName: "java", fileExtension: "java" },
     { languageName: "python", fileExtension: "py" }
 ];
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 // course will be continue form towmorrow
 
